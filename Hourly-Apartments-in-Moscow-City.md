@@ -1,0 +1,2 @@
+https://deart-13.ru/apartamenty-v-moskva-siti/
+Hourly Apartments in Moscow City are prestigious premium real estate located in the heart of the business capital of Russia. This complex is a modern architectural ensemble of skyscrapers offering unique living and investment conditions.
